@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2560 1440" role="img" aria-labelledby="title desc">
+  <title id="title">Blue ink constellation</title>
+  <desc id="desc">An original blue ink illustration of a quiet figure surrounded by botanical arcs and a crescent moon.</desc>
+  <style>
+    .line{fill:none;stroke:#2368b8;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:2200;stroke-dashoffset:2200;animation:ink 7s cubic-bezier(.2,.7,.1,1) forwards}
+    .soft{stroke:#8db5da;opacity:.72}.fine{stroke-width:3}.mid{stroke-width:6}.bold{stroke-width:10}
+    .d1{animation-delay:.08s}.d2{animation-delay:.35s}.d3{animation-delay:.62s}.d4{animation-delay:.89s}.d5{animation-delay:1.16s}.d6{animation-delay:1.43s}.d7{animation-delay:1.7s}.d8{animation-delay:1.97s}.d9{animation-delay:2.24s}.d10{animation-delay:2.51s}
+    @keyframes ink{to{stroke-dashoffset:0}}
+  </style>
+  <rect width="2560" height="1440" fill="#f8fbff"/>
+  <g opacity=".52" fill="none" stroke="#c8dced" stroke-width="2">
+    <circle cx="1970" cy="270" r="166"/><circle cx="1970" cy="270" r="210"/><circle cx="1970" cy="270" r="258"/>
+    <path d="M0 1170 C380 1010 620 1290 960 1160 S1570 1020 1870 1200 S2260 1320 2560 1130"/>
+  </g>
+  <g transform="translate(260 55)">
+    <path class="line bold d1" d="M960 120 C790 165 690 300 730 455 C770 606 925 665 1010 760 C1080 838 1062 1018 940 1135"/>
+    <path class="line mid d2" d="M1012 758 C1150 706 1258 604 1305 466 C1348 337 1288 178 1160 111 C1052 54 914 75 825 154"/>
+    <path class="line fine soft d3" d="M856 181 C680 238 560 420 610 620 C647 766 756 850 832 1002 C896 1130 872 1240 790 1320"/>
+    <path class="line fine d4" d="M884 220 C750 332 735 470 796 558 C844 627 930 642 1006 624 C1054 612 1087 585 1110 547"/>
+    <path class="line mid d5" d="M1096 568 C1025 534 985 487 982 438 C980 390 1011 352 1060 343 C1115 333 1162 366 1174 418"/>
+    <path class="line fine d6" d="M1030 712 C1092 734 1162 721 1226 684 C1287 649 1347 582 1391 500"/>
+    <path class="line fine soft d7" d="M740 384 C555 238 360 292 274 442 C208 558 252 705 374 757 C500 812 638 754 705 640"/>
+    <path class="line mid d8" d="M420 560 C355 520 304 462 300 394 C295 318 350 248 422 225 C503 199 590 228 637 294"/>
+    <path class="line fine d9" d="M300 920 C444 840 590 855 710 954 C805 1032 822 1146 780 1256"/>
+    <path class="line fine soft d10" d="M460 930 C390 1050 402 1172 494 1250 C580 1325 704 1334 788 1279"/>
+    <path class="line mid d1" d="M1260 750 C1390 720 1512 754 1601 835 C1691 916 1736 1038 1708 1158"/>
+    <path class="line fine d2" d="M1336 826 C1450 861 1514 951 1508 1046 C1502 1132 1454 1200 1382 1245"/>
+    <path class="line fine soft d3" d="M1550 760 C1740 695 1904 746 1981 868 C2044 968 2016 1097 1919 1163 C1832 1222 1707 1213 1620 1149"/>
+    <path class="line mid d4" d="M1708 260 C1824 145 2010 147 2110 267 C2202 378 2172 545 2064 620 C1953 696 1774 654 1698 544 C1630 445 1644 323 1708 260Z"/>
+    <path class="line fine soft d5" d="M1800 220 C1905 194 2015 222 2079 302 C2140 378 2130 480 2071 548"/>
+    <path class="line fine d6" d="M1885 270 C1978 279 2038 350 2032 424 C2026 501 1960 553 1889 545 C1822 537 1772 479 1782 408"/>
+    <path class="line mid d7" d="M1460 1200 C1540 1110 1660 1085 1762 1127 C1848 1162 1904 1244 1901 1334"/>
+    <path class="line fine d8" d="M2080 890 C2220 810 2380 848 2450 963 C2512 1064 2488 1196 2390 1253 C2296 1308 2168 1276 2108 1187"/>
+    <path class="line fine soft d9" d="M2246 927 C2324 934 2374 988 2369 1054 C2363 1120 2306 1164 2242 1153 C2181 1143 2144 1088 2156 1028"/>
+    <path class="line mid d10" d="M1640 44 C1720 -12 1834 4 1884 78 C1925 138 1910 224 1850 265 C1781 312 1687 286 1648 214"/>
+    <path class="line fine d1" d="M1100 1120 C1160 1054 1240 1024 1318 1048 C1400 1073 1450 1144 1446 1228"/>
+    <path class="line fine soft d2" d="M1030 1140 C960 1214 946 1310 1000 1378"/>
+  </g>
+  <g fill="none" stroke="#2368b8" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M2050 1040 C1990 990 1935 925 1910 850 C1998 884 2070 942 2100 1012 C2118 1056 2110 1088 2050 1040Z"/>
+    <path d="M2100 1012 C2160 946 2238 918 2310 930 C2268 1000 2192 1044 2100 1012Z"/>
+    <path d="M1910 850 C1928 790 1964 742 2012 710"/>
+    <path d="M1954 744 C1910 680 1900 602 1930 532 C2000 584 2028 668 1954 744Z"/>
+  </g>
+  <circle cx="2240" cy="270" r="9" fill="#2368b8"/><circle cx="2380" cy="410" r="5" fill="#8db5da"/><circle cx="2100" cy="160" r="6" fill="#8db5da"/>
+</svg>
